@@ -1,0 +1,17 @@
+/* 设计变量——取自原站实测（375 视口下 html font-size 16px） */
+:root {
+  --c-primary: #6a21ae;        /* 主色·紫 */
+  --c-primary-half: #b490d6;   /* 主色·半透（按钮未激活态） */
+  --c-primary-light: #f5f0fa;
+  --c-text: #323233;
+  --c-text-2: #646566;
+  --c-text-3: #969799;
+  --c-grey-bg: #f7f7f7;
+  --c-border: #ebedf0;
+  --c-agree-text: #bdbdbd;
+  --c-link: #666666;
+  --radius-btn: 0.59375rem;
+  --h-input: 3.03125rem;
+  --h-btn: 3.3125rem;
+  --font-bold-face: "HarmonyOS MEDIUM", "PingFang SC", "Microsoft Yahei", sans-serif;
+}
